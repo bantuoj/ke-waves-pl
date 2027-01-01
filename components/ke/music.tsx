@@ -67,12 +67,12 @@ export function Music() {
             <h3 className="font-display text-4xl uppercase leading-[0.9] md:text-6xl">Submit your music</h3>
             <p className="leading-relaxed">
               Making music in Kenya (or in the diaspora)? Send it through. Every submission is listened to by a real
-              person on the KE Waves team — we consider tracks for playlists, features and Selects.
+              person on the KE Waves team. We consider tracks for playlists, features and Selects.
             </p>
             <ul className="flex flex-col gap-2 text-sm leading-relaxed">
-              <li>— Released or unreleased tracks welcome</li>
-              <li>— Private SoundCloud, Drive or streaming links are fine</li>
-              <li>— One track per submission, please</li>
+              <li>Released or unreleased tracks welcome</li>
+              <li>Private SoundCloud, Drive or streaming links are fine</li>
+              <li>One track per submission, please</li>
             </ul>
           </div>
           <div className="lg:col-span-7">

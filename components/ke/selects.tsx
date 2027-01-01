@@ -6,7 +6,7 @@ import { Reveal } from './reveal'
 const FORMAT = [
   { k: 'The room', v: 'Small, intimate, capacity-capped. Phones down, ears open.' },
   { k: 'The artists', v: 'Hand-picked emerging Kenyan talent, performing stripped-back.' },
-  { k: 'The sound', v: 'Acoustic, live band or intimate sets — the song at its most honest.' },
+  { k: 'The sound', v: 'Acoustic, live band or intimate sets, the song at its most honest.' },
   { k: 'The capture', v: 'Every session is filmed and recorded, so the moment travels.' },
 ]
 
@@ -71,13 +71,13 @@ export function Selects() {
                 <br />
                 <span className="text-accent">Coming soon</span>
               </p>
-              <div className="relative size-24 shrink-0 overflow-hidden rounded-full bg-ink md:size-32">
-                <Image
-                  src="/images/ke-waves-logo.png"
-                  alt=""
-                  fill
-                  sizes="128px"
-                  className="scale-[1.9] object-cover"
+                <div className="relative size-24 shrink-0 md:size-32">
+                  <Image
+                    src="/images/ke-waves-logo.png"
+                    alt=""
+                    fill
+                    sizes="256px"
+                    className="object-contain"
                 />
               </div>
             </div>

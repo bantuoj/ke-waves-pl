@@ -26,7 +26,7 @@ export function Hero() {
           </h1>
 
           <p className="max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
-            KE Waves discovers, amplifies and celebrates the artists shaping Kenya&apos;s sound — from Nairobi&apos;s
+            KE Waves discovers, amplifies and celebrates the artists shaping Kenya&apos;s sound, from Nairobi&apos;s
             underground to the world. Playlists, intimate live sessions, stories and a community that moves together.
           </p>
 

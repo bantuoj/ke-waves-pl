@@ -4,8 +4,8 @@ import { cn } from '@/lib/utils'
 export function Logo({ size = 64, className, priority }: { size?: number; className?: string; priority?: boolean }) {
   return (
     <div
-      className={cn('relative shrink-0 overflow-hidden', className)}
-      style={{ width: size, height: Math.round(size * 0.87) }}
+      className={cn('relative shrink-0', className)}
+      style={{ width: size, height: Math.round(size * (771 / 900)) }}
     >
       <Image
         src="/images/ke-waves-logo.png"
@@ -13,7 +13,7 @@ export function Logo({ size = 64, className, priority }: { size?: number; classN
         fill
         priority={priority}
         sizes={`${size * 2}px`}
-        className="scale-[1.9] object-cover"
+        className="object-contain"
       />
     </div>
   )

@@ -20,7 +20,7 @@ export function TheWave() {
             <h2 className="font-display text-7xl uppercase leading-[0.85] md:text-9xl">The Wave</h2>
           </div>
           <p className="max-w-sm leading-relaxed">
-            Interviews, discoveries, release notes and culture pieces — the stories behind Kenyan sound.
+            Interviews, discoveries, release notes and culture pieces. The stories behind Kenyan sound.
           </p>
         </div>
 

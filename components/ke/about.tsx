@@ -11,7 +11,7 @@ const PILLARS = [
   {
     word: 'Real.',
     color: 'text-primary',
-    copy: 'Real artists, real rooms, real stories. No hype for hype’s sake — we put the work and the people behind it first.',
+    copy: 'Real artists, real rooms, real stories. No hype for hype’s sake. We put the work and the people behind it first.',
   },
   {
     word: 'Kenyan.',
@@ -38,7 +38,7 @@ export function About() {
                 and too much of it goes unheard. So we built a place to find it.
               </p>
               <p>
-                Our mission is to <strong>discover, amplify, celebrate and connect</strong> Kenyan music and its people —
+                Our mission is to <strong>discover, amplify, celebrate and connect</strong> Kenyan music and its people
                 through curation, live experiences, storytelling and a community that shows up for artists.
               </p>
             </div>

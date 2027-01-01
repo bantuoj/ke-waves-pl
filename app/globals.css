@@ -35,7 +35,7 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-body), 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: var(--font-body), 'Fraunces', Georgia, serif;
   --font-display: var(--font-anton), 'Anton', Impact, sans-serif;
   --font-mono: ui-monospace, monospace;
 

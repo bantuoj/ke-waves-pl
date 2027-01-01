@@ -114,7 +114,7 @@ export function SiteHeader() {
           </ul>
         </nav>
         <p className="mt-8 text-sm text-muted-foreground">
-          RAW. REAL. KENYAN. —{' '}
+          RAW. REAL. KENYAN.{' '}
           <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer" className="text-paper underline">
             @ke_waves
           </a>

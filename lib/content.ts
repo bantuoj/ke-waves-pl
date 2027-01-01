@@ -52,7 +52,7 @@ export const artists: Artist[] = [
     name: 'Blinky Bill',
     genres: ['Experimental', 'Electronic'],
     scene: 'Nairobi',
-    bio: 'A long-standing force in Nairobi’s experimental and electronic scene. Listed here as a recommendation — not as a KE Waves collaborator.',
+    bio: 'A long-standing force in Nairobi’s experimental and electronic scene. Listed here as a recommendation, not as a KE Waves collaborator.',
     image: '/images/artist-4.png',
     tone: 'green',
   },
@@ -61,7 +61,7 @@ export const artists: Artist[] = [
     name: 'Karun',
     genres: ['Alt R&B', 'Soul'],
     scene: 'Nairobi',
-    bio: 'A distinctive voice in Kenyan alternative R&B. Listed here as a recommendation — not as a KE Waves collaborator.',
+    bio: 'A distinctive voice in Kenyan alternative R&B. Listed here as a recommendation, not as a KE Waves collaborator.',
     image: '/images/artist-5.png',
     tone: 'orange',
   },
@@ -70,7 +70,7 @@ export const artists: Artist[] = [
     name: 'Xenia Manasseh',
     genres: ['R&B', 'Neo-Soul'],
     scene: 'Nairobi',
-    bio: 'A Kenyan R&B and soul artist we keep on repeat. Listed here as a recommendation — not as a KE Waves collaborator.',
+    bio: 'A Kenyan R&B and soul artist we keep on repeat. Listed here as a recommendation, not as a KE Waves collaborator.',
     image: '/images/artist-6.png',
     tone: 'purple',
   },
@@ -141,7 +141,7 @@ export const events: KeEvent[] = [
     venue: 'Secret venue, Nairobi',
     status: 'upcoming',
     description:
-      'An intimate evening of stripped-back live performances. Limited capacity — location revealed to ticket holders.',
+      'An intimate evening of stripped-back live performances. Limited capacity. Location revealed to ticket holders.',
     image: '/images/selects-session.png',
     ticketUrl: '#contact',
   },
@@ -164,7 +164,7 @@ export const events: KeEvent[] = [
     date: 'Past edition',
     venue: 'Nairobi',
     status: 'past',
-    description: 'Placeholder for a past edition — add lineup, photos and recap video.',
+    description: 'Placeholder for a past edition. Add lineup, photos and recap video.',
     image: '/images/hero-live.png',
   },
   {
@@ -174,7 +174,7 @@ export const events: KeEvent[] = [
     date: 'Past edition',
     venue: 'Nairobi',
     status: 'past',
-    description: 'Placeholder for a past edition — add lineup, photos and recap video.',
+    description: 'Placeholder for a past edition. Add lineup, photos and recap video.',
     image: '/images/backstage.png',
   },
   {
@@ -184,7 +184,7 @@ export const events: KeEvent[] = [
     date: 'Past edition',
     venue: 'Nairobi',
     status: 'past',
-    description: 'Placeholder for a community listening party — add details and photos.',
+    description: 'Placeholder for a community listening party. Add details and photos.',
     image: '/images/crowd.png',
   },
 ]
@@ -201,21 +201,21 @@ export const projects: Project[] = [
     title: 'Studio Diaries',
     type: 'Content Series',
     description:
-      'A behind-the-scenes series following Kenyan artists through the making of a record. Placeholder — replace with a confirmed project.',
+      'A behind-the-scenes series following Kenyan artists through the making of a record. Placeholder. Replace with a confirmed project.',
     image: '/images/studio.png',
   },
   {
     title: 'Rooftop Frequencies',
     type: 'Live Collaboration',
     description:
-      'A sunset live-music activation with Nairobi creatives. Placeholder — replace with a confirmed partnership.',
+      'A sunset live-music activation with Nairobi creatives. Placeholder. Replace with a confirmed partnership.',
     image: '/images/nairobi-creatives.png',
   },
   {
     title: 'Backstage Pass',
     type: 'Photo Project',
     description:
-      'A documentary photo project capturing the people behind the shows. Placeholder — replace with a confirmed project.',
+      'A documentary photo project capturing the people behind the shows. Placeholder. Replace with a confirmed project.',
     image: '/images/backstage.png',
   },
 ]
@@ -233,7 +233,7 @@ export const stories: Story[] = [
     category: 'Culture',
     title: 'Why Nairobi’s underground is the most exciting room in African music',
     excerpt:
-      'Small rooms, packed floors and artists who refuse to sound like anyone else. A look at the independent spaces building the next generation of Kenyan sound — and the community keeping them alive.',
+      'Small rooms, packed floors and artists who refuse to sound like anyone else. A look at the independent spaces building the next generation of Kenyan sound, and the community keeping them alive.',
     readTime: '6 min read',
     image: '/images/crowd.png',
   },
@@ -241,7 +241,7 @@ export const stories: Story[] = [
     category: 'Discovery',
     title: 'Five Kenyan artists you need on your radar this year',
     excerpt:
-      'From left-field electronics to soft-spoken soul, these are the names filling our playlists and our group chats. Placeholder editorial — replace with your published story.',
+      'From left-field electronics to soft-spoken soul, these are the names filling our playlists and our group chats. Placeholder editorial. Replace with your published story.',
     readTime: '4 min read',
     image: '/images/artist-2.png',
   },
@@ -249,7 +249,7 @@ export const stories: Story[] = [
     category: 'Industry',
     title: 'Owning your masters: a plain-language guide for Kenyan artists',
     excerpt:
-      'Distribution, publishing and royalties explained without the jargon. Placeholder editorial — replace with your published story.',
+      'Distribution, publishing and royalties explained without the jargon. Placeholder editorial. Replace with your published story.',
     readTime: '8 min read',
     image: '/images/studio.png',
   },
@@ -257,7 +257,7 @@ export const stories: Story[] = [
     category: 'Interview',
     title: 'In the room: notes from a KE Waves Selects night',
     excerpt:
-      'What happens when you turn the lights down, the volume down and let the songs breathe. Placeholder editorial — replace with your published story.',
+      'What happens when you turn the lights down, the volume down and let the songs breathe. Placeholder editorial. Replace with your published story.',
     readTime: '5 min read',
     image: '/images/selects-session.png',
   },

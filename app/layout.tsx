@@ -1,13 +1,18 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Anton, Space_Grotesk } from 'next/font/google'
+import { Anton, Fraunces } from 'next/font/google'
 import './globals.css'
 
 const anton = Anton({ subsets: ['latin'], weight: '400', variable: '--font-anton' })
-const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-body' })
+const fraunces = Fraunces({
+  subsets: ['latin'],
+  style: ['normal', 'italic'],
+  axes: ['SOFT', 'WONK'],
+  variable: '--font-body',
+})
 
 export const metadata: Metadata = {
-  title: 'KE WAVES — Raw. Real. Kenyan.',
+  title: 'KE WAVES | Raw. Real. Kenyan.',
   description:
     'KE Waves is a Kenyan music discovery, culture and community platform. Discover emerging Kenyan artists, playlists, KE Waves Selects live sessions, events and stories from the next wave of Kenyan music.',
   keywords: [
@@ -21,7 +26,7 @@ export const metadata: Metadata = {
     'KE Waves Selects',
   ],
   openGraph: {
-    title: 'KE WAVES — Raw. Real. Kenyan.',
+    title: 'KE WAVES | Raw. Real. Kenyan.',
     description: 'The next wave of Kenyan music starts here.',
     images: ['/images/ke-waves-logo.png'],
   },
@@ -40,7 +45,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`bg-background ${anton.variable} ${spaceGrotesk.variable}`}>
+    <html lang="en" className={`bg-background ${anton.variable} ${fraunces.variable}`}>
       <body className="antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}

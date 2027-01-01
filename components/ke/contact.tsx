@@ -25,7 +25,7 @@ export function Contact() {
             waves.
           </h2>
           <p className="max-w-md text-lg leading-relaxed">
-            Whether you&apos;re an artist, a brand, a venue or a fellow creative — if you care about Kenyan music, we
+            Whether you&apos;re an artist, a brand, a venue or a fellow creative, if you care about Kenyan music, we
             want to hear from you.
           </p>
           <ul className="flex flex-wrap gap-2" aria-label="Who we work with">

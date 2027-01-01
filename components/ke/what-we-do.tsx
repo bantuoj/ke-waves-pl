@@ -23,7 +23,7 @@ const SERVICES = [
   },
   {
     title: 'Live Experiences',
-    copy: 'Selects, Sessions and pop-ups — intimate rooms where the music comes first.',
+    copy: 'Selects, Sessions and pop-ups: intimate rooms where the music comes first.',
     hover: 'hover:bg-accent hover:text-accent-foreground',
     href: '#events',
   },
@@ -41,7 +41,7 @@ const SERVICES = [
   },
   {
     title: 'Music Storytelling',
-    copy: 'Interviews, essays and discoveries on The Wave — the stories behind the sound.',
+    copy: 'Interviews, essays and discoveries on The Wave, the stories behind the sound.',
     hover: 'hover:bg-wave-purple hover:text-paper',
     href: '#the-wave',
   },
